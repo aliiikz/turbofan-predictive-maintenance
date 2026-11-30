@@ -61,6 +61,8 @@ I use it with [Antigravity CLI](https://antigravity.google), which reads MCP ser
 
 Then ask "Which engines should we service first, and why?"
 
+![Antigravity CLI using the MCP tools](doc/agy.png)
+
 ## Run it
 
 1. Download `CMAPSSData.zip` from the [NASA data portal](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data) and put `train_FD001.txt`, `test_FD001.txt` and `RUL_FD001.txt` in a `data/` folder.
