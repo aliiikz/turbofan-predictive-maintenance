@@ -1,0 +1,904 @@
+{
+  "engines": [
+    {
+      "engine_id": 1,
+      "last_cycle": 31,
+      "predicted_rul": 122.8,
+      "true_rul": 112,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 2,
+      "last_cycle": 49,
+      "predicted_rul": 117.6,
+      "true_rul": 98,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 3,
+      "last_cycle": 126,
+      "predicted_rul": 53.6,
+      "true_rul": 69,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 4,
+      "last_cycle": 106,
+      "predicted_rul": 104.3,
+      "true_rul": 82,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 5,
+      "last_cycle": 98,
+      "predicted_rul": 107.8,
+      "true_rul": 91,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 6,
+      "last_cycle": 105,
+      "predicted_rul": 108.9,
+      "true_rul": 93,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 7,
+      "last_cycle": 160,
+      "predicted_rul": 103.1,
+      "true_rul": 91,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 8,
+      "last_cycle": 166,
+      "predicted_rul": 81.4,
+      "true_rul": 95,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 9,
+      "last_cycle": 55,
+      "predicted_rul": 114.3,
+      "true_rul": 111,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 10,
+      "last_cycle": 192,
+      "predicted_rul": 107.0,
+      "true_rul": 96,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 11,
+      "last_cycle": 83,
+      "predicted_rul": 72.9,
+      "true_rul": 97,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 12,
+      "last_cycle": 217,
+      "predicted_rul": 87.8,
+      "true_rul": 124,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 13,
+      "last_cycle": 195,
+      "predicted_rul": 97.4,
+      "true_rul": 95,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 14,
+      "last_cycle": 46,
+      "predicted_rul": 104.1,
+      "true_rul": 107,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 15,
+      "last_cycle": 76,
+      "predicted_rul": 117.9,
+      "true_rul": 83,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 16,
+      "last_cycle": 113,
+      "predicted_rul": 99.2,
+      "true_rul": 84,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 17,
+      "last_cycle": 165,
+      "predicted_rul": 49.0,
+      "true_rul": 50,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 18,
+      "last_cycle": 133,
+      "predicted_rul": 81.3,
+      "true_rul": 28,
+      "degrading": true,
+      "degradation_start_cycle": 128,
+      "status": "warning"
+    },
+    {
+      "engine_id": 19,
+      "last_cycle": 135,
+      "predicted_rul": 112.8,
+      "true_rul": 87,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 20,
+      "last_cycle": 184,
+      "predicted_rul": 22.9,
+      "true_rul": 16,
+      "degrading": true,
+      "degradation_start_cycle": 172,
+      "status": "critical"
+    },
+    {
+      "engine_id": 21,
+      "last_cycle": 148,
+      "predicted_rul": 78.7,
+      "true_rul": 57,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 22,
+      "last_cycle": 39,
+      "predicted_rul": 109.4,
+      "true_rul": 111,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 23,
+      "last_cycle": 130,
+      "predicted_rul": 123.2,
+      "true_rul": 113,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 24,
+      "last_cycle": 186,
+      "predicted_rul": 19.3,
+      "true_rul": 20,
+      "degrading": true,
+      "degradation_start_cycle": 152,
+      "status": "critical"
+    },
+    {
+      "engine_id": 25,
+      "last_cycle": 48,
+      "predicted_rul": 115.5,
+      "true_rul": 145,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 26,
+      "last_cycle": 76,
+      "predicted_rul": 116.6,
+      "true_rul": 119,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 27,
+      "last_cycle": 140,
+      "predicted_rul": 113.9,
+      "true_rul": 66,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 28,
+      "last_cycle": 158,
+      "predicted_rul": 103.1,
+      "true_rul": 97,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 29,
+      "last_cycle": 171,
+      "predicted_rul": 82.3,
+      "true_rul": 90,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 30,
+      "last_cycle": 143,
+      "predicted_rul": 102.8,
+      "true_rul": 115,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 31,
+      "last_cycle": 196,
+      "predicted_rul": 13.4,
+      "true_rul": 8,
+      "degrading": true,
+      "degradation_start_cycle": 166,
+      "status": "critical"
+    },
+    {
+      "engine_id": 32,
+      "last_cycle": 145,
+      "predicted_rul": 51.3,
+      "true_rul": 48,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 33,
+      "last_cycle": 50,
+      "predicted_rul": 107.2,
+      "true_rul": 106,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 34,
+      "last_cycle": 203,
+      "predicted_rul": 10.3,
+      "true_rul": 7,
+      "degrading": true,
+      "degradation_start_cycle": 169,
+      "status": "critical"
+    },
+    {
+      "engine_id": 35,
+      "last_cycle": 198,
+      "predicted_rul": 11.3,
+      "true_rul": 11,
+      "degrading": true,
+      "degradation_start_cycle": 181,
+      "status": "critical"
+    },
+    {
+      "engine_id": 36,
+      "last_cycle": 126,
+      "predicted_rul": 24.7,
+      "true_rul": 19,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "critical"
+    },
+    {
+      "engine_id": 37,
+      "last_cycle": 121,
+      "predicted_rul": 80.7,
+      "true_rul": 21,
+      "degrading": true,
+      "degradation_start_cycle": 116,
+      "status": "warning"
+    },
+    {
+      "engine_id": 38,
+      "last_cycle": 125,
+      "predicted_rul": 54.8,
+      "true_rul": 50,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 39,
+      "last_cycle": 37,
+      "predicted_rul": 119.7,
+      "true_rul": 142,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 40,
+      "last_cycle": 133,
+      "predicted_rul": 32.9,
+      "true_rul": 28,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 41,
+      "last_cycle": 123,
+      "predicted_rul": 73.5,
+      "true_rul": 18,
+      "degrading": true,
+      "degradation_start_cycle": 114,
+      "status": "warning"
+    },
+    {
+      "engine_id": 42,
+      "last_cycle": 156,
+      "predicted_rul": 25.4,
+      "true_rul": 10,
+      "degrading": true,
+      "degradation_start_cycle": 136,
+      "status": "critical"
+    },
+    {
+      "engine_id": 43,
+      "last_cycle": 172,
+      "predicted_rul": 98.4,
+      "true_rul": 59,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 44,
+      "last_cycle": 54,
+      "predicted_rul": 104.5,
+      "true_rul": 109,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 45,
+      "last_cycle": 152,
+      "predicted_rul": 65.8,
+      "true_rul": 114,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 46,
+      "last_cycle": 146,
+      "predicted_rul": 38.3,
+      "true_rul": 47,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 47,
+      "last_cycle": 73,
+      "predicted_rul": 104.7,
+      "true_rul": 135,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 48,
+      "last_cycle": 78,
+      "predicted_rul": 103.8,
+      "true_rul": 92,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 49,
+      "last_cycle": 303,
+      "predicted_rul": 19.3,
+      "true_rul": 21,
+      "degrading": true,
+      "degradation_start_cycle": 263,
+      "status": "critical"
+    },
+    {
+      "engine_id": 50,
+      "last_cycle": 74,
+      "predicted_rul": 105.7,
+      "true_rul": 79,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 51,
+      "last_cycle": 144,
+      "predicted_rul": 108.4,
+      "true_rul": 114,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 52,
+      "last_cycle": 189,
+      "predicted_rul": 32.3,
+      "true_rul": 29,
+      "degrading": true,
+      "degradation_start_cycle": 168,
+      "status": "warning"
+    },
+    {
+      "engine_id": 53,
+      "last_cycle": 164,
+      "predicted_rul": 36.9,
+      "true_rul": 26,
+      "degrading": true,
+      "degradation_start_cycle": 152,
+      "status": "warning"
+    },
+    {
+      "engine_id": 54,
+      "last_cycle": 121,
+      "predicted_rul": 121.7,
+      "true_rul": 97,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 55,
+      "last_cycle": 113,
+      "predicted_rul": 107.3,
+      "true_rul": 137,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 56,
+      "last_cycle": 136,
+      "predicted_rul": 14.0,
+      "true_rul": 15,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "critical"
+    },
+    {
+      "engine_id": 57,
+      "last_cycle": 160,
+      "predicted_rul": 104.2,
+      "true_rul": 103,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 58,
+      "last_cycle": 176,
+      "predicted_rul": 47.7,
+      "true_rul": 37,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 59,
+      "last_cycle": 94,
+      "predicted_rul": 118.0,
+      "true_rul": 114,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 60,
+      "last_cycle": 147,
+      "predicted_rul": 107.8,
+      "true_rul": 100,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 61,
+      "last_cycle": 159,
+      "predicted_rul": 45.6,
+      "true_rul": 21,
+      "degrading": true,
+      "degradation_start_cycle": 150,
+      "status": "warning"
+    },
+    {
+      "engine_id": 62,
+      "last_cycle": 232,
+      "predicted_rul": 52.9,
+      "true_rul": 54,
+      "degrading": true,
+      "degradation_start_cycle": 221,
+      "status": "warning"
+    },
+    {
+      "engine_id": 63,
+      "last_cycle": 155,
+      "predicted_rul": 81.6,
+      "true_rul": 72,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 64,
+      "last_cycle": 168,
+      "predicted_rul": 40.6,
+      "true_rul": 28,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 65,
+      "last_cycle": 71,
+      "predicted_rul": 124.7,
+      "true_rul": 128,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 66,
+      "last_cycle": 147,
+      "predicted_rul": 16.2,
+      "true_rul": 14,
+      "degrading": true,
+      "degradation_start_cycle": 133,
+      "status": "critical"
+    },
+    {
+      "engine_id": 67,
+      "last_cycle": 71,
+      "predicted_rul": 109.3,
+      "true_rul": 77,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 68,
+      "last_cycle": 187,
+      "predicted_rul": 11.9,
+      "true_rul": 8,
+      "degrading": true,
+      "degradation_start_cycle": 165,
+      "status": "critical"
+    },
+    {
+      "engine_id": 69,
+      "last_cycle": 54,
+      "predicted_rul": 107.5,
+      "true_rul": 121,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 70,
+      "last_cycle": 152,
+      "predicted_rul": 107.9,
+      "true_rul": 94,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 71,
+      "last_cycle": 68,
+      "predicted_rul": 111.2,
+      "true_rul": 118,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 72,
+      "last_cycle": 131,
+      "predicted_rul": 83.3,
+      "true_rul": 50,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 73,
+      "last_cycle": 112,
+      "predicted_rul": 102.4,
+      "true_rul": 131,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 74,
+      "last_cycle": 137,
+      "predicted_rul": 99.9,
+      "true_rul": 126,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 75,
+      "last_cycle": 88,
+      "predicted_rul": 116.0,
+      "true_rul": 113,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 76,
+      "last_cycle": 205,
+      "predicted_rul": 12.3,
+      "true_rul": 10,
+      "degrading": true,
+      "degradation_start_cycle": 167,
+      "status": "critical"
+    },
+    {
+      "engine_id": 77,
+      "last_cycle": 162,
+      "predicted_rul": 43.9,
+      "true_rul": 34,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 78,
+      "last_cycle": 72,
+      "predicted_rul": 124.9,
+      "true_rul": 107,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 79,
+      "last_cycle": 101,
+      "predicted_rul": 122.4,
+      "true_rul": 63,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 80,
+      "last_cycle": 133,
+      "predicted_rul": 84.6,
+      "true_rul": 90,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 81,
+      "last_cycle": 213,
+      "predicted_rul": 9.1,
+      "true_rul": 8,
+      "degrading": true,
+      "degradation_start_cycle": 190,
+      "status": "critical"
+    },
+    {
+      "engine_id": 82,
+      "last_cycle": 162,
+      "predicted_rul": 14.6,
+      "true_rul": 9,
+      "degrading": true,
+      "degradation_start_cycle": 146,
+      "status": "critical"
+    },
+    {
+      "engine_id": 83,
+      "last_cycle": 73,
+      "predicted_rul": 112.2,
+      "true_rul": 137,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 84,
+      "last_cycle": 172,
+      "predicted_rul": 87.2,
+      "true_rul": 58,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 85,
+      "last_cycle": 34,
+      "predicted_rul": 115.5,
+      "true_rul": 118,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 86,
+      "last_cycle": 110,
+      "predicted_rul": 100.6,
+      "true_rul": 89,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 87,
+      "last_cycle": 56,
+      "predicted_rul": 111.8,
+      "true_rul": 116,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 88,
+      "last_cycle": 68,
+      "predicted_rul": 115.8,
+      "true_rul": 115,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 89,
+      "last_cycle": 177,
+      "predicted_rul": 113.2,
+      "true_rul": 136,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 90,
+      "last_cycle": 146,
+      "predicted_rul": 28.9,
+      "true_rul": 28,
+      "degrading": true,
+      "degradation_start_cycle": 145,
+      "status": "critical"
+    },
+    {
+      "engine_id": 91,
+      "last_cycle": 234,
+      "predicted_rul": 16.9,
+      "true_rul": 38,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "critical"
+    },
+    {
+      "engine_id": 92,
+      "last_cycle": 150,
+      "predicted_rul": 20.4,
+      "true_rul": 20,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "critical"
+    },
+    {
+      "engine_id": 93,
+      "last_cycle": 244,
+      "predicted_rul": 39.4,
+      "true_rul": 85,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "warning"
+    },
+    {
+      "engine_id": 94,
+      "last_cycle": 133,
+      "predicted_rul": 70.4,
+      "true_rul": 55,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 95,
+      "last_cycle": 89,
+      "predicted_rul": 107.7,
+      "true_rul": 128,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 96,
+      "last_cycle": 97,
+      "predicted_rul": 119.8,
+      "true_rul": 137,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 97,
+      "last_cycle": 134,
+      "predicted_rul": 81.5,
+      "true_rul": 82,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 98,
+      "last_cycle": 121,
+      "predicted_rul": 77.1,
+      "true_rul": 59,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 99,
+      "last_cycle": 97,
+      "predicted_rul": 122.9,
+      "true_rul": 117,
+      "degrading": false,
+      "degradation_start_cycle": null,
+      "status": "healthy"
+    },
+    {
+      "engine_id": 100,
+      "last_cycle": 198,
+      "predicted_rul": 16.8,
+      "true_rul": 20,
+      "degrading": true,
+      "degradation_start_cycle": 170,
+      "status": "critical"
+    }
+  ]
+}

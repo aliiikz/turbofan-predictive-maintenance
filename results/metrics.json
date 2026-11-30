@@ -1,0 +1,12 @@
+{
+  "validation_rmse_baseline": 41.7,
+  "validation_rmse_random_forest": 16.9,
+  "test_rmse_random_forest": 19.8,
+  "train_engines_with_degradation_detected": 100,
+  "median_warning_cycles_before_failure": 31.0,
+  "test_engines_by_status": {
+    "healthy": 65,
+    "critical": 18,
+    "warning": 17
+  }
+}

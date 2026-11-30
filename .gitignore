@@ -1,0 +1,10 @@
+# Dataset files are downloaded by each user, not stored in the repo
+data/
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Go binary
+mcp-server/mcp-server
